@@ -1,0 +1,2 @@
+# SafeSchool
+just work
